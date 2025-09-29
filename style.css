@@ -1,0 +1,105 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: #202C36;
+}
+
+
+.navbar{
+    background-color: #2B3844;
+    padding: 23px 81px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.navbar > select,h2{
+    color: white;
+}
+
+select{
+    background-color: transparent;
+    border: none;
+    outline: none;
+}
+
+
+
+main{
+    padding: 0 81px;
+
+}
+
+
+
+.search_wrapper{
+    margin-top: 48px;
+    width: 416px;
+    height: 56px;
+    background-color: #2B3844;
+    display: flex;
+    gap: 24px;
+    align-items: center;
+    padding: 0 32px;
+
+}
+
+.search_wrapper > input{
+    background-color: transparent;
+    outline: none;
+    border: none;
+    color: white;
+    font-size: 18px;
+}
+
+
+.search_wrapper> input::placeholder{
+    color: white;
+}
+
+.card_flags{
+    width: 264px;
+    height: 250px;
+    background-color: #2B3844;
+    margin-top: 48px;
+}
+
+
+
+
+
+.card_flags > img{
+    width: 100%;
+}
+
+
+.card_flags > h3{
+    text-align: center;
+    margin-top: 32px;
+    color: white;
+}
+
+
+.container_card{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+
+
+@media(max-width:768px){
+    .search_wrapper{
+        width: 100%;
+    }
+}
+
+
+@media(max-width:700px){
+    .container_card{
+        justify-content: center;
+        gap: 20px;
+    }
+}
